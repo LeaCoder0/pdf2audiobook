@@ -1,0 +1,4 @@
+numpy
+soundfile
+pypdf
+kokoro-onnx
